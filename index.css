@@ -1,0 +1,395 @@
+/* ------------------------------
+   🧩 ESTILOS GENERALES
+------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* ------------------------------
+   📦 CONTENEDOR PRINCIPAL
+------------------------------ */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f2f2f2; /* gris claro */
+  padding: 40px;
+}
+
+/* ------------------------------
+   🧱 COLUMNAS
+------------------------------ */
+.columna {
+  padding: 20px;
+}
+
+.izquierda {
+  flex: 1;
+  background-color: #f2f2f2;
+  border-right: none;
+}
+.seccion i {
+  color: #060606; 
+  margin-right: 8px;
+  font-size: 1em;
+  vertical-align: middle;
+}
+.derecha {
+  flex: 2;
+  background-color: #f2f2f2;
+}
+
+/* ------------------------------
+   📚 SECCIONES
+------------------------------ */
+.seccion {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 6px -2px rgba(0,0,0,0.15);
+}
+/* ====== Sección Hobbies ====== */
+.hobbies {
+  padding: 10px; /* poco margen interno para acercarse al borde */
+}
+
+/* Contenedor de los 3 hobbies */
+.hob {
+  display: flex;
+  flex-direction: column; /* ahora en columna */
+  gap: 15px; /* espacio entre los 3 bloques */
+}
+
+/* Cada hobby */
+.hob-item {
+  display: flex;
+  flex-direction: column; /* asegura que imagen, título y texto estén en columna */
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: left;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Imagen del hobby */
+.hob-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Título y texto */
+.hob-item h4 {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.hob-item p {
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hob {
+    flex-direction: column;
+  }
+
+  .hob-item {
+    width: 100%;
+  }
+}
+
+.seccion h2 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.seccion p {
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+.seccion > img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* ------------------------------
+   🖼️ MINI-ITEM (imagen + texto)
+------------------------------ */
+.mini-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.mini-item img {
+  width: 80px; /* Tamaño pequeño */
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 12px;
+}
+
+/* Contenedor de los textos */
+.mini-item .texto {
+  display: flex;
+  align-items: center;
+  gap: 8px;          /* Espacio entre textos */
+  flex-wrap: wrap;   /* Permite que se acomoden si el espacio no alcanza */
+}
+
+/* Textos internos */
+.mini-item h3, 
+.mini-item h4, 
+.mini-item p {
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.mini-item h3 {
+  font-weight: normal;
+  color: #555;
+  
+}
+
+.mini-item h4 {
+  font-weight: bold;
+}
+
+.mini-item p {
+  color: #666;
+  line-height: 1.4;
+}
+
+.mayor {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+/* contenedores grandes*/
+.max-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px; /* espacio entre imagen y texto */
+  margin: 40px 0;
+}
+
+
+
+.max-item img {
+  width: auto; 
+  height:auto;
+  border-radius: 8px;
+  object-fit: cover;
+  
+}
+
+/* Contenedor de los textos */
+.max-item .texto1 {
+  display: flex;
+  align-items: left;
+  gap: 10px;          /* Espacio entre textos */
+  flex-wrap: wrap;   /* Permite que se acomoden si el espacio no alcanza */
+}
+
+/* Textos internos */
+.texto1 {
+  display: flex;
+  flex-direction: column;  /* 🔸 Coloca los elementos uno debajo del otro */
+  
+}
+
+
+
+.texto1 h5, 
+.texto1 h6,
+.texto1 p {
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.texto1 h5 {
+  font-weight: normal;
+  
+}
+
+.texto1 h6 {
+  font-weight: bold;
+  font-size: 1.3em;
+  color: #555;
+}
+
+.texto1 p {
+  color: #666;
+  line-height: 1.4;
+}
+/* 🔁 Para invertir el orden de la imagen y el texto */
+.item.reversa {
+  display: flex;
+  flex-direction: row-reverse; /* imagen a la derecha, texto a la izquierda */
+  align-items: center;
+  gap: 20px;
+}
+
+.item.reversa img {
+  
+  margin-left: 20px;  /* espacio entre texto e imagen */
+  margin-right: 0;
+}
+
+/* ------------------------------
+   🎨 BOTONES (Demo / Code)
+------------------------------ */
+.botones {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  text-decoration: none;
+  font-size: 0.9em;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+/* 🔹 Botón Demo */
+.btn.demo {
+  background-color: #1971a3; /* azul */
+  color: #fff;
+  border-color: #1971a3;
+}
+
+.btn.demo:hover {
+  background-color: #145b82;
+}
+
+/* ⚪ Botón Code */
+.btn.code {
+  background-color: #fff;
+  color: #1971a3;
+  border: 2px solid #1971a3;
+}
+
+.btn.code:hover {
+  background-color: #1971a3;
+  color: #fff;
+}
+
+
+
+/* ------------------------------
+   📱 RESPONSIVE
+------------------------------ */
+
+/* Tablet y móviles medianos */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .izquierda, .derecha {
+    flex: 1;
+    border-right: none;
+    border-bottom: 2px solid #ccc;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 600px) {
+  .mini-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mini-item .texto {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mini-item img {
+    margin-bottom: 6px;
+  }
+}
+.skills {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.skills-col {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.15);
+}
+
+.skills h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.skills label {
+  display: block;
+  margin: 10px 0 4px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* 🎨 Estilo para las barras <progress> */
+progress {
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  appearance: none;
+}
+
+/* Chrome, Edge, Safari */
+progress::-webkit-progress-bar {
+  background-color: #eee;
+  border-radius: 6px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #78797a;
+  border-radius: 6px;
+}
+
+/* Firefox */
+progress::-moz-progress-bar {
+  background-color: #a0a3a4;
+  border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills {
+    flex-direction: column;
+  }
+}
